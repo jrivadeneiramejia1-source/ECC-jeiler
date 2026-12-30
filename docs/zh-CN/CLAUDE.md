@@ -33,7 +33,7 @@ node tests/hooks/hooks.test.js
 
 - **agents/** - 用于委派的专业化子代理（规划器、代码审查员、TDD 指南等）
 - **skills/** - 工作流定义和领域知识（编码标准、模式、测试）
-- **commands/** - 由用户调用的斜杠命令（/tdd, /plan, /e2e 等）
+- **commands/** - 由用户调用的斜杠命令（/plan, /code-review, /build-fix 等）
 - **hooks/** - 基于触发的自动化（会话持久化、工具前后钩子）
 - **rules/** - 始终遵循的指南（安全、编码风格、测试要求）
 - **mcp-configs/** - 用于外部集成的 MCP 服务器配置
@@ -42,9 +42,9 @@ node tests/hooks/hooks.test.js
 
 ## 关键命令
 
-- `/tdd` - 测试驱动开发工作流
+- `tdd-workflow` (skill) - 测试驱动开发工作流
 - `/plan` - 实施规划
-- `/e2e` - 生成并运行端到端测试
+- `e2e-testing` (skill) - 生成并运行端到端测试
 - `/code-review` - 质量审查
 - `/build-fix` - 修复构建错误
 - `/learn` - 从会话中提取模式

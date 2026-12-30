@@ -33,7 +33,7 @@ El proyecto está organizado en varios componentes principales:
 
 - **agents/** - Subagentes especializados para delegación (planner, code-reviewer, tdd-guide, etc.)
 - **skills/** - Definiciones de flujos de trabajo y conocimiento de dominio (estándares de codificación, patrones, pruebas)
-- **commands/** - Comandos slash invocados por usuarios (/tdd, /plan, /e2e, etc.)
+- **commands/** - Comandos slash invocados por usuarios (/plan, /code-review, /build-fix, etc.)
 - **hooks/** - Automatizaciones basadas en eventos (persistencia de sesión, hooks pre/post-herramienta)
 - **rules/** - Directrices de cumplimiento obligatorio (seguridad, estilo de código, requisitos de prueba)
 - **mcp-configs/** - Configuraciones de servidores MCP para integraciones externas
@@ -42,9 +42,9 @@ El proyecto está organizado en varios componentes principales:
 
 ## Comandos Clave
 
-- `/tdd` - Flujo de trabajo de desarrollo guiado por pruebas
+- `tdd-workflow` (skill) - Flujo de trabajo de desarrollo guiado por pruebas
 - `/plan` - Planificación de implementación
-- `/e2e` - Generar y ejecutar pruebas E2E
+- `e2e-testing` (skill) - Generar y ejecutar pruebas E2E
 - `/code-review` - Revisión de calidad
 - `/build-fix` - Corregir errores de build
 - `/learn` - Extraer patrones de las sesiones
@@ -75,8 +75,6 @@ Usa las siguientes skills cuando trabajes en archivos relacionados:
 
 | Archivo(s) | Skill |
 |---------|-------|
-| `README.md` | `/readme` |
-| `.github/workflows/*.yml` | `/ci-workflow` |
 | `*.tsx`, `*.jsx`, `components/**` | `react-patterns`, `react-testing` — para trabajo específico de React invoca `/react-review`, `/react-build`, `/react-test` |
 
 Al crear subagentes, siempre pasa las convenciones de la skill respectiva al prompt del agente.

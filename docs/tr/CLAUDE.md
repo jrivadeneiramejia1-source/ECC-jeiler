@@ -33,7 +33,7 @@ Proje, birkaç temel bileşen halinde organize edilmiştir:
 
 - **agents/** - Delegasyon için özelleşmiş alt agent'lar (planner, code-reviewer, tdd-guide, vb.)
 - **skills/** - İş akışı tanımları ve alan bilgisi (coding standards, patterns, testing)
-- **commands/** - Kullanıcılar tarafından çağrılan slash komutları (/tdd, /plan, /e2e, vb.)
+- **commands/** - Kullanıcılar tarafından çağrılan slash komutları (/plan, /code-review, /build-fix, vb.)
 - **hooks/** - Tetikleyici tabanlı otomasyonlar (session persistence, pre/post-tool hooks)
 - **rules/** - Her zaman takip edilmesi gereken yönergeler (security, coding style, testing requirements)
 - **mcp-configs/** - Harici entegrasyonlar için MCP server konfigürasyonları
@@ -42,9 +42,9 @@ Proje, birkaç temel bileşen halinde organize edilmiştir:
 
 ## Temel Komutlar
 
-- `/tdd` - Test-driven development iş akışı
+- `tdd-workflow` (skill) - Test-driven development iş akışı
 - `/plan` - Uygulama planlaması
-- `/e2e` - E2E testleri oluştur ve çalıştır
+- `e2e-testing` (skill) - E2E testleri oluştur ve çalıştır
 - `/code-review` - Kalite incelemesi
 - `/build-fix` - Build hatalarını düzelt
 - `/learn` - Oturumlardan kalıpları çıkar

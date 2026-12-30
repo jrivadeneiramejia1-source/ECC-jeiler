@@ -33,7 +33,7 @@ node tests/hooks/hooks.test.js
 
 - **agents/** - 委任用の専門サブエージェント（planner、code-reviewer、tdd-guide等）
 - **skills/** - ワークフロー定義とドメイン知識（コーディング標準、パターン、テスト）
-- **commands/** - ユーザーが呼び出すスラッシュコマンド（/tdd、/plan、/e2e等）
+- **commands/** - ユーザーが呼び出すスラッシュコマンド（/plan、/code-review、/build-fix等）
 - **hooks/** - トリガーベースの自動化（セッション永続化、pre/postツールフック）
 - **rules/** - 常に従うべきガイドライン（セキュリティ、コーディングスタイル、テスト要件）
 - **mcp-configs/** - 外部統合用のMCPサーバー設定
@@ -42,9 +42,9 @@ node tests/hooks/hooks.test.js
 
 ## 主要コマンド
 
-- `/tdd` - テスト駆動開発ワークフロー
+- `tdd-workflow` (skill) - テスト駆動開発ワークフロー
 - `/plan` - 実装計画
-- `/e2e` - E2Eテストの生成と実行
+- `e2e-testing` (skill) - E2Eテストの生成と実行
 - `/code-review` - 品質レビュー
 - `/build-fix` - ビルドエラーの修正
 - `/learn` - セッションからパターンを抽出
@@ -68,14 +68,5 @@ CONTRIBUTING.mdの形式に従ってください：
 - フック：matcherとhooks配列を含むJSON
 
 ファイル命名：小文字のハイフン区切り（例：`python-reviewer.md`、`tdd-workflow.md`）
-
-## スキル
-
-関連ファイルの作業時に以下のスキルを使用してください：
-
-| ファイル | スキル |
-|---------|--------|
-| `README.md` | `/readme` |
-| `.github/workflows/*.yml` | `/ci-workflow` |
 
 サブエージェントを生成する際は、常に該当スキルの規約をエージェントのプロンプトに渡してください。
